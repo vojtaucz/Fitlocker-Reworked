@@ -1,8 +1,14 @@
+<script setup lang="ts">
+  definePageMeta({
+     middleware: 'user-exist-check'
+     })
+</script>
 <template>
   <div>
-    <profile-profilepage/>
-    User name: {{ $route.params.user }}
+    <mainpage-header/>
+    <profile-profileimg :name="$route.params.user" />
+    <profile-posts/>
   </div>
 </template>
 
- 
+
