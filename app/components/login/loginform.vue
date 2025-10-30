@@ -1,22 +1,45 @@
+<script lang="ts" setup>
+const router = useRouter()
+const email = ref('')
+const password = ref('')
+async function submit () {
+  try {
+    const pass = await $fetch("/api/login", {
+    method: "POST",
+    body: {
+      email: email.value,
+      password: password.value
+    }
+  }) 
+  email.value = ""
+  password.value = ""
+  console.log(pass);
+  localStorage.setItem('auth_token', pass.token)
+  router.push('/')
+  } catch(error
+  ) {
+
+  }
+  
+    
+}
+</script>
 <template>
-  <div>
-    <form>
+  <div class="form">
             <h2>Přihlášení</h2>
-            <input name="email" type="email" placeholder="Váš@email.cz">
-            <input name="name" placeholder="Váše jméno">
-            <input name="heslo" type="password" placeholder="*******">
-            <button type="submit">
+            <input v-model="email" type="email" placeholder="Váš@email.cz">
+            <input v-model="password" type="password" placeholder="*******">
+            <button type="submit" @click="submit()">
                 Přihlásit
             </button>
-        </form>
+            <a @click="router.push('/register')" >Potřebujete si účet vytvořit?</a>
+            <a @click="router.push('/forgotten-password')" >Zapomenute heslo?</a>
   </div>
 </template>
 
-<script lang="ts" setup>
-</script>
 
 <style>
-    form {
+    .form {
         padding-top:  50px;
         display: flex;
         flex-direction: column;
@@ -24,7 +47,7 @@
         align-items: center;
         gap: 25px;
        } 
-       form > input {
+       .form > input {
         width: 9vw ;
        }
        h2 {
@@ -32,5 +55,9 @@
        }
        p , button{
         font-family: inter;
+       }
+       a {
+        color:blue;
+        text-decoration: underline;
        }
 </style>

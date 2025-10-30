@@ -1,7 +1,8 @@
 <template>
   <div>
     <mainpage-header/>
-    <login-loginform/>
+    <login-regform/>
+    <mainpage-sidepanel/>
   </div>
 </template>
 
