@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>A social app for sharing outfits.</b><br>
-  Recently revisited to make an better
+  Recently revisited and reworked to make it better.
 </p>
 
 <p align="center">
@@ -17,7 +17,6 @@
 
 <p align="center">
   <a href="#-screenshots">Screenshots</a> •
-  <a href="#-features">Features</a> •
   <a href="#%EF%B8%8F-tech-stack">Tech Stack</a> •
   <a href="#-getting-started">Getting Started</a> •
   <a href="#%EF%B8%8F-roadmap">Roadmap</a>
