@@ -28,24 +28,10 @@
 
 ## 📸 Screenshots
 
-<!-- Put screenshots in a "screenshots" folder in this repo. A GIF of you clicking through the app looks best. -->
 <p align="center">
   <img src="screenshots/home.png" width="49%" alt="Home page">
   <img src="screenshots/profile.png" width="49%" alt="Profile page">
 </p>
-
-## ✨ Features
-
-| | Feature | |
-|:-:|---|:-:|
-| 🔐 | **Accounts.** Register and log in. Passwords are hashed with bcrypt and sessions use JWT. | ✅ |
-| 👤 | **Profiles.** Profile picture, bio, likes and followers. | ✅ |
-| 🔥 | **Trending.** The fits getting the most attention right now. | 🚧 |
-| ❤️ | **Most liked.** The all-time favourite fits. | 🚧 |
-| 🔎 | **Search.** Find people and outfits. | 🚧 |
-| 📝 | **Posts.** Every fit gets its own page. | 🚧 |
-
-<sub>✅ done · 🚧 in progress</sub>
 
 ## 🛠️ Tech Stack
 
