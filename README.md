@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Vue_3-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D" alt="Vue">
   <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
-  <img src="https://img.shields.io/badge/status-in_development-C98986?style=for-the-badge" alt="Status: in development">
+  <img src="https://img.shields.io/badge/status-closed-C98986?style=for-the-badge" alt="Status: closed">
 </p>
 
 <p align="center">
@@ -28,8 +28,7 @@
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="screenshots/home.png" width="49%" alt="Home page">
-  <img src="screenshots/profile.png" width="49%" alt="Profile page">
+  <img src="https://vojtechusela.xyz/photos/Fitlocker.png" width="49%" alt="Home page">
 </p>
 
 ## 🛠️ Tech Stack
