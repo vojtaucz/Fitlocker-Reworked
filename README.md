@@ -1,11 +1,10 @@
-<!-- Header banner in the app's own colors (#8B575C → #C98986) -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B575C,100:C98986&height=220&section=header&text=Fitlocker&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Fits.%20Everywhere.&descAlignY=58&descSize=22&animation=fadeIn" alt="Fitlocker" width="100%">
 </p>
 
 <p align="center">
   <b>A social app for sharing outfits.</b><br>
-  Post your fits, follow people with great style and see what's trending.
+  Recently revisited to make an better
 </p>
 
 <p align="center">
